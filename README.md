@@ -21,9 +21,9 @@ costs, and allocate limited maintenance resources efficiently.
 
 ## Dataset
 
-We use the Microsoft Azure Predictive Maintenance dataset,
-a synthetic benchmark representing industrial operations across
-100 machines throughout 2015.
+We use the [Microsoft Azure Predictive Maintenance dataset](https://www.kaggle.com/datasets/arnabbiswas1/microsoft-azure-predictive-maintenance),
+accessed through Kaggle. This synthetic benchmark represents
+industrial operations across 100 machines throughout 2015.
 
 The dataset consists of five files:
 
@@ -35,6 +35,7 @@ The dataset consists of five files:
 | PdM_failures.csv | Component failure records | 761 |
 | PdM_machines.csv | Machine characteristics | 100 |
 
+The datasets are included in this repository for reproducibility.
 The telemetry dataset should remain compressed because the
 predictive modeling notebook reads the ZIP file directly.
 
@@ -128,22 +129,37 @@ jupyter notebook
 
 ## Reproducing the Results
 
-1. Ensure all five dataset files are located in the repository
-   root directory.
+Ensure all five raw dataset files are located in the repository
+root directory and the `team_handoff/` folder remains intact.
 
-2. Open `Project_code_v2.ipynb` and execute the notebook cells
-   sequentially to reproduce the exploratory analysis, feature
-   engineering, predictive modeling, evaluation, and prediction
-   exports.
+### Step 1: Predictive Modeling
 
-3. Run the decision analysis notebook using the exported
-   model predictions.
+Open `predictive_modeling.ipynb` and execute the notebook cells
+sequentially to reproduce the exploratory analysis, feature
+engineering, model training, evaluation, probability calibration,
+and prediction exports.
 
-4. Open and execute the maintenance dashboard notebook to
-   launch the interactive prototype.
+### Step 2: Decision Analysis
 
-The notebooks can also be run in Google Colab, provided the
-required datasets and dependencies are available.
+Open `decision_analysis.ipynb` and execute the notebook cells
+sequentially to reproduce the maintenance strategy comparisons,
+economic analysis, and sensitivity analyses.
+
+### Step 3: Interactive Dashboard
+
+Open `maintenance_dashboard.ipynb` and execute the notebook
+cells to launch the interactive maintenance decision dashboard.
+
+### Using Precomputed Predictions
+
+The `team_handoff/` directory contains precomputed model
+predictions, evaluation metrics, and supporting data.
+These files allow users to reproduce the decision analysis
+and launch the interactive dashboard without retraining
+the predictive models.
+
+The notebooks can also be run in Google Colab, provided
+the required files and dependencies are available.
 
 ## Limitations
 
