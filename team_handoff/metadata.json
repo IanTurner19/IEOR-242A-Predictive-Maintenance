@@ -1,0 +1,11 @@
+{
+  "primary_model": "Boosting \u2014 calibrated",
+  "primary_threshold": 0.7159782965534159,
+  "target": "Any component failure in (datetime, datetime + 24 hours]",
+  "historical_windows": "[datetime - 24 hours, datetime)",
+  "dataset": "Synthetic Microsoft Azure Predictive Maintenance benchmark",
+  "timestamp_timezone": "Not specified by the source; no conversion applied",
+  "validation_use": "Policy development and sensitivity analysis",
+  "test_use": "Frozen-policy evaluation; do not tune policies on test outcomes",
+  "sklearn_version": "1.7.2"
+}

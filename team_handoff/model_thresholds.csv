@@ -1,0 +1,9 @@
+model,probability_column,threshold,threshold_basis,selected_primary
+Logistic regression — unweighted,p_logistic_unweighted,0.5,0.5 reference threshold,False
+Logistic regression — tuned,p_logistic_tuned,0.5,0.5 reference threshold,False
+CART — tuned,p_cart,0.5,0.5 reference threshold,False
+Random Forest — full training,p_random_forest,0.43696035526648813,95% validation hourly-recall target,False
+Boosting — full training,p_boosting,0.5,0.5 reference threshold,False
+Neural Network — unweighted,p_neural_network,0.5,0.5 reference threshold,False
+Boosting — calibrated,p_boosting_calibrated,0.7159782965534159,95% validation hourly-recall target,True
+Historical-rate baseline,p_baseline,0.5,0.5 reference threshold,False
