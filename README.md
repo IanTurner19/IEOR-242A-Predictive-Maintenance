@@ -174,7 +174,7 @@ the required files and dependencies are available.
 
 ## AI Usage Disclosure
 
-ChatGPT, OpenAI Codex, and Google Gemini were used to assist
+ChatGPT, OpenAI Codex, Claude, and Google Gemini were used to assist
 with analytical guidance, code development, debugging,
 documentation, and presentation design. The team is responsible
 for verifying and understanding the submitted work.
